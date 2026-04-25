@@ -1,0 +1,9 @@
+Company: Green Dental Clinic
+
+Green Dental Clinic provides preventive dentistry, teeth cleaning, emergency dental appointments, cosmetic dentistry, and dental implants. The clinic is open from Monday to Friday, 9:00 AM to 6:00 PM, and Saturday from 10:00 AM to 2:00 PM.
+
+New patients can book an appointment through the website contact form or by calling the reception desk. Emergency appointments are usually handled on the same day when available.
+
+The clinic accepts private payment and selected insurance plans. Patients should bring their ID, insurance card, and previous dental records if available.
+
+For marketing, the clinic wants to improve local Google Ads campaigns, track form submissions, and answer common patient questions automatically through a website chatbot.
