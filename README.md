@@ -24,15 +24,15 @@ Long documents are often difficult to search manually, especially when users nee
 
 ### App Home
 
-![App Home](assets/app_home.png)
+![App Home](assets/app_home.PNG)
 
 ### Correct Answer Example
 
-![Correct Answer Demo](assets/correct_answer_demo.png)
+![Correct Answer Demo](assets/correct_answer_demo.PNG)
 
 ### Not Found Example
 
-![Not Found Demo](assets/not_found_demo.png)
+![Not Found Demo](assets/not_found_demo.PNG)
 
 ## Tech Stack
 
